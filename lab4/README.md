@@ -24,6 +24,7 @@ minikube service service-a --url - получение URL приложения
 minikube service service-b --url - получение URL приложения
 
 **Использованные команды Kubectl**
+
 kubectl get deployments - просмотр Deployment
 kubectl get pods - просмотр Pod
 kubectl get services - просмотр Service
