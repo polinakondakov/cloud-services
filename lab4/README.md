@@ -25,13 +25,13 @@ minikube service service-b --url - получение URL приложения
 
 **Использованные команды Kubectl**
 
-*kubectl get deployments - просмотр Deployment
-*kubectl get pods - просмотр Pod
-*kubectl get services - просмотр Service
-*kubectl get nodes - просмотр узлов
-*kubectl apply -f - создание и обновление ресурсов из YAML
-*kubectl describe pods - подробная информация о Pod
-*kubectl describe deployment - подробная информация о Deployment
-*kubectl logs - просмотр логов приложения
-*kubectl scale - изменение количества реплик приложения
-*kubectl scale deployment service-a --replicas=3 - увеличить количество реплик сервиса А до трёх, после выполнения команды Kubernetes запустил три Pod
+1. kubectl get deployments - просмотр Deployment
+2. kubectl get pods - просмотр Pod
+3. kubectl get services - просмотр Service
+4. kubectl get nodes - просмотр узлов
+5. kubectl apply -f - создание и обновление ресурсов из YAML
+6. kubectl describe pods - подробная информация о Pod
+7. kubectl describe deployment - подробная информация о Deployment
+8. kubectl logs - просмотр логов приложения
+9. kubectl scale - изменение количества реплик приложения
+10. kubectl scale deployment service-a --replicas=3 - увеличить количество реплик сервиса А до трёх, после выполнения команды Kubernetes запустил три Pod
